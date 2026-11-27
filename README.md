@@ -1,5 +1,8 @@
 # Herói do Desktop (HeroiPet)
 
+Pensado e desenolvido por Bia Krepel. 
+"First project. A lifetime of possibilities." 
+
 Um herói em pixel art que **vive na área de trabalho do Windows**: anda sozinho, luta contra monstros, desvia de projéteis,
 colhe maçãs, assa o próprio lanche, dorme de vez em quando e evolui com o tempo. No **modo jogo** você assume o controle e
 enfrenta um **Dragão** no final. Existe também uma **versão web** do mesmo jogo.
